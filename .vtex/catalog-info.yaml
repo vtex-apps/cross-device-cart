@@ -8,6 +8,6 @@ metadata:
     vtex.com/platform-flow-id: Shopper#2
     vtex.com/application-id: M9T7T2ZE
 spec:
-  type: service
+  type: backend-api
   lifecycle: deprecated
   owner: te-0013
